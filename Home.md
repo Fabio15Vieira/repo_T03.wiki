@@ -24,7 +24,7 @@ Para desenvolver um sistema de pedidos de manutenção nos precisamos de envolve
 * Empresa de construção e manutenção.
 * Empresa de habitação.
 * Os inquilinos.
-* Profissionais na área (eletricistas, picheleiro …)
+* Profissionais na área (eletricistas, picheleiro, pintor …)
 
 ## Diagrama de contexto
 
