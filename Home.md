@@ -36,7 +36,7 @@ O diagrama de contexto, a figura a seguir, mostra quem vai usar o sistema o os s
 ## Atores
 * **Utilizador** - representa os inquilinos, que podem pedir por serviços de manutenção e solicitar um orçamento. Ele pode comprar e cancelar o serviço de forma fácil e tem o apoio de um profissional da área para o ajudar. 
 * **Funcionário** - O funcionário verifica se o pedido de manutenção é necessário. Ele também é responsável por fazer orçamento.
-* **Profissional** - O profissional da área valida e sugere alterações no orçamento e marca o hora para a manutenção. Ele tem acesso a várias informações de stock de material para poder fazer o melhor gerenciamento. 
+* **Profissional** - O profissional da área valida e sugere alterações no orçamento e marca a hora para a manutenção. Ele tem acesso a várias informações de stock de material para poder fazer o melhor gerenciamento. 
 * **LDAP** — *external system* utilizado pela empresa de manutenção como um repositório de informação para os profissionais e como serviço de autenticação.
 
 ## Recursos de alto nível por componente
